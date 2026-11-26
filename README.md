@@ -2,6 +2,8 @@
 
 ### Sistema web para la gestión y seguimiento de citas médicas
 
+link: https://uajscampus.duckdns.org/.
+
 **Proyecto de aula — Asignatura: Uso de Framework Laravel**
 
 CitaVital es una aplicación web diseñada para facilitar la gestión y el seguimiento de citas médicas en una EPS o IPS.
