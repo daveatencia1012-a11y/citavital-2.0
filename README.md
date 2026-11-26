@@ -2,7 +2,6 @@
 
 ### Sistema web para la gestión y seguimiento de citas médicas
 
-link: https://uajscampus.duckdns.org/.
 
 **Proyecto de aula — Asignatura: Uso de Framework Laravel**
 
